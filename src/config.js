@@ -7,7 +7,7 @@ export const PRODUCT = 'Man Power'
 
 // WhatsApp number in international format, digits only (no +, no spaces).
 // e.g. Nigerian 0803 123 4567  ->  2348031234567
-export const WHATSAPP_NUMBER = '2348000000000'
+export const WHATSAPP_NUMBER = '2349063940769'
 
 export const CURRENCY = '₦'
 
