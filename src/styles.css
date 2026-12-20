@@ -145,6 +145,7 @@ p { margin: 0 0 1em; }
 .benefits { background: var(--ink-2); }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: end; margin-bottom: 52px; }
 .mega { font-size: clamp(72px, 12vw, 160px); line-height: .82; margin: 0; }
+.mega small { display: block; font-size: .36em; line-height: 1; letter-spacing: .04em; margin-bottom: 8px; }
 .mega span { display: block; font-size: .24em; letter-spacing: .14em; color: var(--gold); margin-top: 14px; }
 .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .card { position: relative; padding: 30px 26px; border-radius: var(--r); background: linear-gradient(180deg, var(--ink-3), var(--ink-2)); border: 1px solid var(--line); overflow: hidden; transition: transform .25s, border-color .25s; }

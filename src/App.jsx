@@ -99,15 +99,14 @@ export default function App() {
                 <span className="gold">Own the night.</span>
               </h1>
               <p className="lead">
-                <b>{BRAND} {PRODUCT}</b> is a bold herbal mixture made for men who refuse to be average:
-                in the gym, at work, and <em>behind closed doors.</em>
+                <b>{PRODUCT}</b> is a bold herbal mixture made for men who refuse to be average,{' '}
+                <em>especially in the other room.</em>
               </p>
               <div className="cta-row">
                 <a className="btn btn-gold btn-lg" href="#pricing">Get yours now <span aria-hidden="true">→</span></a>
                 <a className="btn btn-wa btn-lg" href={waDefault} target="_blank" rel="noopener"><WhatsAppIcon /> Order on WhatsApp</a>
               </div>
               <ul className="chips">
-                <li><Check /> Pay on delivery</li>
                 <li><Check /> Nationwide</li>
                 <li><Check /> Discreet box</li>
               </ul>
@@ -159,7 +158,7 @@ export default function App() {
             <div className="split">
               <div className="reveal">
                 <p className="kicker">Introducing</p>
-                <h2 className="mega">{PRODUCT}<span>by {BRAND}</span></h2>
+                <h2 className="mega"><small>Happy Family</small>Man Power<span>by {BRAND}</span></h2>
               </div>
               <p className="sub reveal">
                 A natural herbal syrup made with herbs that generations of African men have relied on.
@@ -314,7 +313,7 @@ export default function App() {
             <h2>She deserves <span className="gold">the full man.</span></h2>
             <p className="sub">Stop wondering. Start performing.</p>
             <div className="cta-row center-row">
-              <a className="btn btn-gold btn-lg" href="#pricing">Order {PRODUCT} <span aria-hidden="true">→</span></a>
+              <a className="btn btn-gold btn-lg" href="#pricing">Order now <span aria-hidden="true">→</span></a>
               <a className="btn btn-wa btn-lg" href={waDefault} target="_blank" rel="noopener"><WhatsAppIcon /> WhatsApp us</a>
             </div>
           </div>

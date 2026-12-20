@@ -3,7 +3,7 @@
 // ============================================================
 
 export const BRAND = 'Amicable Nature'
-export const PRODUCT = 'Man Power'
+export const PRODUCT = 'Happy Family Man Power'
 
 // WhatsApp number in international format, digits only (no +, no spaces).
 // e.g. Nigerian 0803 123 4567  ->  2348031234567
