@@ -27,7 +27,7 @@ export default function OrderForm({ selected, onSelect }) {
     if (f.name.trim().length < 2) er.name = 'Tell us your name'
     if (f.phone.replace(/\D/g, '').length < 10) er.phone = 'Enter a valid phone number'
     if (!f.state) er.state = 'Pick your state'
-    if (f.address.trim().length < 8) er.address = 'Full address helps the rider find you'
+    if (f.address.trim().length < 8) er.address = 'Full address helps us deliver fast'
     setErrors(er)
     return Object.keys(er).length === 0
   }
@@ -54,7 +54,7 @@ export default function OrderForm({ selected, onSelect }) {
       `*Name:* ${f.name}\n*Phone:* ${f.phone}\n` +
       (f.phone2 ? `*Backup:* ${f.phone2}\n` : '') +
       `*Package:* ${pkgText}\n*State:* ${f.state}\n*Address:* ${f.address}\n\n` +
-      `I'll pay on delivery. Please confirm.`
+      `Please confirm my order and send payment details.`
     setSent(true)
     window.location.href = waLink(msg)
   }
@@ -112,7 +112,7 @@ export default function OrderForm({ selected, onSelect }) {
       <button className="btn btn-gold btn-block" type="submit">
         Place my order <span aria-hidden="true">→</span>
       </button>
-      <p className="form-fine">🔒 No payment now. You pay the rider when it arrives. Plain, unbranded packaging.</p>
+      <p className="form-fine">⚡ We confirm your order and payment details on WhatsApp. Fast delivery in plain, unbranded packaging.</p>
     </form>
   )
 }

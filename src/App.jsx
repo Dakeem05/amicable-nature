@@ -25,7 +25,7 @@ const BENEFITS = [
 
 const COMPARE = [
   ['Natural herbal mixture', 'Harsh synthetic pills'],
-  ['Pay only when it reaches you', 'Pay upfront and pray it arrives'],
+  ['Fast delivery to your door', 'Slow delivery, weeks of waiting'],
   ['Plain, unbranded delivery', 'Embarrassing packaging'],
   ['Real person on WhatsApp', 'No one to answer your questions'],
   ['Delivered nationwide', 'Only in big cities'],
@@ -33,14 +33,14 @@ const COMPARE = [
 
 const FAQ = [
   ['How fast is delivery?', 'Most orders arrive within 1–3 days in Lagos and major cities, and 2–5 days elsewhere in Nigeria. We confirm your timeline on WhatsApp.'],
-  ['Do I pay before delivery?', 'No. You pay the rider in cash or by transfer when the package is in your hand.'],
+  ['How do I pay?', 'After you order, we confirm everything on WhatsApp and send you our payment details. Once payment is confirmed, your order goes out fast.'],
   ['Will anyone know what I ordered?', 'No. It comes in plain packaging with nothing on the outside about what is inside.'],
   ['How do I take it?', 'Shake well and follow the directions printed on the pack. Do not take more than the stated amount.'],
   ['Who should NOT take it?', 'Anyone under 18. If you have a heart condition or high blood pressure, or you take any regular medication, speak to your doctor before using any herbal product.'],
   ['How many bottles should I get?', 'One bottle to try it. Most men go for 2 or 3 so they can use it consistently without running out.'],
 ]
 
-const TICKER = ['Pay on delivery', 'Nationwide delivery', 'Discreet packaging', 'Herbal mixture', 'Adults 18+ only']
+const TICKER = ['Fast delivery', 'Nationwide delivery', 'Discreet packaging', 'Herbal mixture', 'Adults 18+ only']
 
 export default function App() {
   const [pkg, setPkg] = useState('duo')
@@ -107,6 +107,7 @@ export default function App() {
                 <a className="btn btn-wa btn-lg" href={waDefault} target="_blank" rel="noopener"><WhatsAppIcon /> Order on WhatsApp</a>
               </div>
               <ul className="chips">
+                <li><Check /> Fast delivery</li>
                 <li><Check /> Nationwide</li>
                 <li><Check /> Discreet box</li>
               </ul>
@@ -188,8 +189,8 @@ export default function App() {
             <ol className="steps-row">
               {[
                 ['Order', 'Fill the form or tap WhatsApp. Takes 30 seconds.'],
-                ['Receive', 'Delivered to your door in a plain package.'],
-                ['Pay', 'Pay the rider only when it is in your hand.'],
+                ['Confirm', 'We confirm your order and payment details on WhatsApp.'],
+                ['Receive', 'Fast delivery to your door in a plain package.'],
                 ['Perform', 'Take as directed on the pack. Let her be the judge.'],
               ].map(([t, d], i) => (
                 <li key={t} className="reveal" style={{ transitionDelay: `${i * 80}ms` }}>
@@ -275,10 +276,10 @@ export default function App() {
           <div className="wrap order-grid">
             <div className="order-copy reveal">
               <p className="kicker">Last step</p>
-              <h2>Place your order. <span className="gold">Pay when it lands.</span></h2>
+              <h2>Place your order. <span className="gold">Delivered fast.</span></h2>
               <p className="sub">Fill this in, and WhatsApp opens with your order ready to send. We confirm and dispatch the same day.</p>
               <ul className="ticks">
-                <li><Check /> No payment until delivery</li>
+                <li><Check /> Fast delivery</li>
                 <li><Check /> Plain, unbranded package</li>
                 <li><Check /> Delivery anywhere in Nigeria</li>
                 <li><Check /> Real human support on WhatsApp</li>
