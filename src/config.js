@@ -57,41 +57,27 @@ export const REVIEWS = []
 export const REVIEW_SCREENSHOTS = []
 
 // ------------------------------------------------------------
-//  PHOTOS & VIDEOS
-//  Put files in /public/media and set src, e.g. src: '/media/video1.mp4'
-//  Until src is set, the page shows a labelled placeholder box.
-//  Videos: MP4 (H.264), under ~8 MB, 16:9 for video1, 9:16 for video2.
-//  Photos: JPG/WebP, ~1600px on the long side.
+//  PHOTOS, VIDEOS & CAROUSELS
+//  Put files in /public/media, then set src (or add to images).
+//  Until filled, each slot shows a dashed box with its label.
+//  See MEDIA.md for where each slot sits on the page.
 // ------------------------------------------------------------
 export const MEDIA = {
-  video1: {
-    label: 'VIDEO 1: Bedroom teaser',
-    hint: 'Short loop (10–20s). Couple in a dim bedroom, close and playful, clothed or under sheets. Suggestive, no nudity.',
-    src: '', poster: '',
-  },
-  picture1: {
-    label: 'PICTURE 1: The problem',
-    hint: 'Man sitting on the edge of the bed looking frustrated, partner turned away in the background.',
-    src: '', alt: 'Frustrated man sitting on the edge of a bed',
-  },
-  picture2: {
-    label: 'PICTURE 2: The confident man',
-    hint: 'Strong shirtless man, moody lighting. Confident, powerful.',
-    src: '', alt: 'Confident man',
-  },
-  picture3: {
-    label: 'PICTURE 3: Happy couple',
-    hint: 'Couple laughing together in bed under the sheets, morning light. Satisfied, close.',
-    src: '', alt: 'Happy couple in bed',
-  },
-  video2: {
-    label: 'VIDEO 2: Product / customer video',
-    hint: 'Vertical (9:16). Client showing the product and explaining it, or a REAL customer talking about results (with permission).',
-    src: '', poster: '',
-  },
-  picture4: {
-    label: 'PICTURE 4: Final banner',
-    hint: 'Wide shot. Couple embracing in a dark, warm-lit bedroom, faces close. Sensual, no nudity.',
-    src: '', alt: 'Couple embracing',
-  },
+  picture1: { label: 'PICTURE 1', src: '', alt: '' },
+  picture2: { label: 'PICTURE 2', src: '', alt: '' },
+  picture3: { label: 'PICTURE 3', src: '', alt: '' },
+  picture4: { label: 'PICTURE 4', src: '', alt: '' },
+  picture5: { label: 'PICTURE 5', src: '', alt: '' },
+  picture6: { label: 'PICTURE 6', src: '', alt: '' },
+  video1: { label: 'VIDEO 1', src: '', poster: '' },
+  video2: { label: 'VIDEO 2', src: '', poster: '' },
+}
+
+// Carousels: add as many images as you like, e.g.
+//   images: ['/media/c1-1.jpg', '/media/c1-2.jpg', '/media/c1-3.jpg']
+// Empty = shows `placeholders` dashed slides.
+export const CAROUSELS = {
+  carousel1: { label: 'CAROUSEL 1', images: [], placeholders: 5 },
+  carousel2: { label: 'CAROUSEL 2', images: [], placeholders: 5 },
+  carousel3: { label: 'CAROUSEL 3', images: [], placeholders: 5 },
 }

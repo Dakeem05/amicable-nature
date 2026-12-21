@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { BRAND, PRODUCT, PACKAGES, REVIEWS, REVIEW_SCREENSHOTS } from './config'
 import { money, waDefault, waPackage } from './lib'
 import Media from './components/Media'
+import Carousel from './components/Carousel'
 import OrderForm from './components/OrderForm'
 import { WhatsAppIcon, Check, Cross, Bolt, Flame, Shield, Crown, Leaf, Heart } from './components/Icons'
 
@@ -133,6 +134,13 @@ export default function App() {
           </div>
         </div></div>
 
+        {/* CAROUSEL 1 */}
+        <section className="section gallery">
+          <div className="wrap">
+            <Carousel id="carousel1" ratio="4 / 5" />
+          </div>
+        </section>
+
         {/* PROBLEM */}
         <section className="section problem">
           <div className="wrap narrow">
@@ -207,6 +215,13 @@ export default function App() {
           </div>
         </section>
 
+        {/* CAROUSEL 2 */}
+        <section className="section gallery">
+          <div className="wrap">
+            <Carousel id="carousel2" ratio="1 / 1" />
+          </div>
+        </section>
+
         {/* VIDEO 2 */}
         <section className="section watch">
           <div className="wrap center">
@@ -259,6 +274,9 @@ export default function App() {
           </section>
         )}
 
+        {/* PICTURE 5 */}
+        <div className="wrap narrow"><Media id="picture5" ratio="16 / 9" className="mb" /></div>
+
         {/* PRICING */}
         <section className="section pricing" id="pricing">
           <div className="wrap">
@@ -304,6 +322,13 @@ export default function App() {
           </div>
         </section>
 
+        {/* CAROUSEL 3 */}
+        <section className="section gallery">
+          <div className="wrap">
+            <Carousel id="carousel3" ratio="3 / 4" />
+          </div>
+        </section>
+
         {/* FAQ */}
         <section className="section faq">
           <div className="wrap narrow">
@@ -322,6 +347,9 @@ export default function App() {
         </section>
 
         {/* FINAL CTA */}
+        {/* PICTURE 6 */}
+        <div className="wrap narrow"><Media id="picture6" ratio="4 / 3" className="mb" /></div>
+
         <section className="final">
           <div className="wrap">
             <Media id="picture4" ratio="21 / 9" className="mb banner" />

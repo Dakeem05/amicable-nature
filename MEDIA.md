@@ -1,23 +1,31 @@
-# Photos & videos to add
+# Photos, videos & carousels
 
-Each slot shows a dashed gold box with its label on the live page until you fill it.
+Each empty slot shows a dashed gold box with its label on the live page.
 
-**How to fill a slot**
-1. Put the file in `public/media/` (e.g. `public/media/video1.mp4`)
-2. In `src/config.js` → `MEDIA`, set its `src` (e.g. `src: '/media/video1.mp4'`)
+## How to fill
+1. Put files in `public/media/`
+2. In `src/config.js`:
+   - Single slots → `MEDIA.picture1.src = '/media/your-file.jpg'`
+   - Videos → `MEDIA.video1.src = '/media/your-file.mp4'`
+   - Carousels → `CAROUSELS.carousel1.images = ['/media/a.jpg', '/media/b.jpg', ...]` (any number; autoplays once filled)
 3. Commit and push. Vercel redeploys.
 
-| Slot | Where on the page | Shape | What goes there |
-|---|---|---|---|
-| **Product photo** | Hero, top right | Cut-out PNG | Already done (`public/product.png`) |
-| **VIDEO 1** | "Introducing Happy Family Man Power" section, above the 6 benefit cards | 16:9, loops muted | 10–20s bedroom teaser: couple close and playful, clothed or under sheets. No nudity. |
-| **PICTURE 1** | "Man to man" problem section, under "She won't say it…" | 4:3 | Man on the edge of the bed, frustrated; partner turned away behind him |
-| **PICTURE 2** | Under the 6 benefit cards (left) | 4:5 portrait | Strong shirtless man, moody light, confident |
-| **PICTURE 3** | Under the 6 benefit cards (right) | 4:5 portrait | Couple laughing in bed under the sheets, morning light |
-| **VIDEO 2** | New "See it for yourself" section, before the comparison table | 9:16 vertical | Client presenting the product, or a real customer talking (with permission) |
-| **PICTURE 4** | Final "She deserves the full man" section, banner | 21:9 wide | Couple embracing in a dark, warm-lit bedroom, faces close |
+## Slots, top to bottom
 
-**File tips**
-- Videos: MP4 (H.264), under ~8 MB each, no sound needed (they autoplay muted)
-- Photos: JPG or WebP, about 1600px on the long side
-- Use photos you have the rights to (licensed stock or the client's own). Free sources such as Pexels and Unsplash have couple and fitness shots that fit.
+| Slot | Where | Shape |
+|---|---|---|
+| Product photo | Hero | Cut-out PNG (`public/product.png`) |
+| **CAROUSEL 1** | Right after the gold "STAMINA · DRIVE" band | 4:5 slides |
+| **PICTURE 1** | Problem section, under "She won't say it…" | 4:3 |
+| **VIDEO 1** | Under "Introducing Happy Family Man Power" | 16:9 |
+| **PICTURE 2 + 3** | Side by side under the 6 benefit cards | 4:5 each |
+| **CAROUSEL 2** | After the 1-2-3-4 steps | 1:1 slides |
+| **VIDEO 2** | "See it for yourself" section | 9:16 vertical |
+| **PICTURE 5** | Between comparison table and pricing | 16:9 |
+| **CAROUSEL 3** | After the order form | 3:4 slides |
+| **PICTURE 6** | After the FAQ | 4:3 |
+| **PICTURE 4** | Banner above "She deserves the full man" | 21:9 (4:3 on phones) |
+
+## Tips
+- Photos: JPG/WebP, ~1600px long side. Videos: MP4 (H.264), under ~8 MB, autoplay muted.
+- An unused slot can be removed by deleting its `<Media … />` or `<Carousel … />` line in `src/App.jsx`.

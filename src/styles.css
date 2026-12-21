@@ -281,6 +281,22 @@ p { margin: 0 0 1em; }
 .watch { background: radial-gradient(60% 60% at 50% 40%, rgba(224,37,27,.16), transparent 70%), var(--ink); }
 @media (max-width: 600px) { .duo { grid-template-columns: 1fr; } .media.banner { aspect-ratio: 4 / 3 !important; } }
 
+/* ---------- Carousels ---------- */
+.gallery { padding: clamp(40px, 6vw, 70px) 0; background: var(--ink); }
+.carousel { position: relative; }
+.car-track { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding-bottom: 4px; }
+.car-track::-webkit-scrollbar { display: none; }
+.car-slide { flex: 0 0 calc((100% - 28px) / 3); scroll-snap-align: start; border-radius: var(--r); overflow: hidden; background: var(--ink-3); border: 1px solid var(--line); }
+.car-slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.car-slide.media-empty { display: grid; place-items: center; text-align: center; padding: 16px; border: 2px dashed rgba(232,179,75,.45); background: repeating-linear-gradient(-45deg, rgba(232,179,75,.04) 0 14px, transparent 14px 28px), var(--ink-2); }
+.car-btn { position: absolute; top: calc(50% - 22px); transform: translateY(-50%); width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--line); background: rgba(10,8,7,.8); color: var(--gold); font-size: 30px; line-height: 1; cursor: pointer; display: grid; place-items: center; backdrop-filter: blur(6px); }
+.car-btn.prev { left: -8px; } .car-btn.next { right: -8px; }
+.car-dots { display: flex; justify-content: center; gap: 8px; margin-top: 16px; }
+.car-dots button { width: 9px; height: 9px; padding: 0; border-radius: 99px; border: 0; background: rgba(244,236,224,.22); cursor: pointer; transition: width .2s, background .2s; }
+.car-dots button.on { width: 26px; background: var(--gold); }
+@media (max-width: 960px) { .car-slide { flex-basis: calc((100% - 14px) / 2); } }
+@media (max-width: 600px) { .car-slide { flex-basis: 82%; } .car-btn { display: none; } }
+
 /* ---------- Reveal ---------- */
 .reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
 .reveal.in { opacity: 1; transform: none; }

@@ -23,7 +23,7 @@ export default function Media({ id, ratio = '16 / 9', className = '' }) {
     <div className={`media media-empty reveal ${className}`} style={style}>
       <div>
         <strong>{m.label}</strong>
-        <span>{m.hint}</span>
+        <span>{isVideo ? 'MP4 video' : 'Image'} · {ratio.replace(/\s/g, '')}</span>
         <code>config.js → MEDIA.{id}</code>
       </div>
     </div>
