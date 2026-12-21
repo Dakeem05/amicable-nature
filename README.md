@@ -18,7 +18,9 @@ Everything lives in **`src/config.js`**:
 - `GOOGLE_FORM`: optional order logging (step-by-step instructions are in the file)
 - `REVIEWS` / `REVIEW_SCREENSHOTS`: real customer feedback only; the section stays hidden until you add some
 
-Product photo: replace `public/product.jpg` (a clean shot on a plain background looks best).
+Product photo: replace `public/product.png` (a cut-out PNG with a transparent background looks best).
+
+Photos and videos: see `MEDIA.md` for each labelled slot. Put files in `public/media/` and set their paths in `src/config.js` → `MEDIA`.
 Footer disclaimer is in `src/App.jsx`. Update it if the product has a NAFDAC number.
 
 ## Deploy to Vercel

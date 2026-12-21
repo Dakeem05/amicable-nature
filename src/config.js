@@ -55,3 +55,43 @@ export const REVIEWS = []
 // Optional: screenshots of real WhatsApp feedback placed in /public,
 // e.g. ['/review1.jpg', '/review2.jpg']. Hidden while empty.
 export const REVIEW_SCREENSHOTS = []
+
+// ------------------------------------------------------------
+//  PHOTOS & VIDEOS
+//  Put files in /public/media and set src, e.g. src: '/media/video1.mp4'
+//  Until src is set, the page shows a labelled placeholder box.
+//  Videos: MP4 (H.264), under ~8 MB, 16:9 for video1, 9:16 for video2.
+//  Photos: JPG/WebP, ~1600px on the long side.
+// ------------------------------------------------------------
+export const MEDIA = {
+  video1: {
+    label: 'VIDEO 1: Bedroom teaser',
+    hint: 'Short loop (10–20s). Couple in a dim bedroom, close and playful, clothed or under sheets. Suggestive, no nudity.',
+    src: '', poster: '',
+  },
+  picture1: {
+    label: 'PICTURE 1: The problem',
+    hint: 'Man sitting on the edge of the bed looking frustrated, partner turned away in the background.',
+    src: '', alt: 'Frustrated man sitting on the edge of a bed',
+  },
+  picture2: {
+    label: 'PICTURE 2: The confident man',
+    hint: 'Strong shirtless man, moody lighting. Confident, powerful.',
+    src: '', alt: 'Confident man',
+  },
+  picture3: {
+    label: 'PICTURE 3: Happy couple',
+    hint: 'Couple laughing together in bed under the sheets, morning light. Satisfied, close.',
+    src: '', alt: 'Happy couple in bed',
+  },
+  video2: {
+    label: 'VIDEO 2: Product / customer video',
+    hint: 'Vertical (9:16). Client showing the product and explaining it, or a REAL customer talking about results (with permission).',
+    src: '', poster: '',
+  },
+  picture4: {
+    label: 'PICTURE 4: Final banner',
+    hint: 'Wide shot. Couple embracing in a dark, warm-lit bedroom, faces close. Sensual, no nudity.',
+    src: '', alt: 'Couple embracing',
+  },
+}

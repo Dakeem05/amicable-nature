@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { BRAND, PRODUCT, PACKAGES, REVIEWS, REVIEW_SCREENSHOTS } from './config'
 import { money, waDefault, waPackage } from './lib'
-import AgeGate from './components/AgeGate'
+import Media from './components/Media'
 import OrderForm from './components/OrderForm'
 import { WhatsAppIcon, Check, Cross, Bolt, Flame, Shield, Crown, Leaf, Heart } from './components/Icons'
 
@@ -64,8 +64,6 @@ export default function App() {
 
   return (
     <>
-      <AgeGate />
-
       {/* Ticker */}
       <div className="ticker" aria-label="Key benefits">
         <div className="ticker-track">
@@ -116,7 +114,7 @@ export default function App() {
             <div className="hero-visual">
               <div className="glow" aria-hidden="true" />
               <div className="ring" aria-hidden="true" />
-              <img src="/product.jpg" alt={`${BRAND} ${PRODUCT} herbal syrup box`} className="product" width="370" height="690" />
+              <img src="/product.png" alt={`${PRODUCT} herbal syrup, box and bottle`} className="product" width="476" height="604" />
               <div className="stamp" aria-hidden="true"><span>100%</span>Herbal</div>
               <div className="price-flag">
                 <small>From</small>
@@ -150,6 +148,7 @@ export default function App() {
               She won't say it. <span className="gold">But she notices.</span><br />
               And deep down, <span className="gold">so do you.</span>
             </blockquote>
+            <Media id="picture1" ratio="4 / 3" className="mt" />
           </div>
         </section>
 
@@ -166,6 +165,7 @@ export default function App() {
                 No gimmicks. No synthetic pills. Just the old ways, in a bottle, for the modern man.
               </p>
             </div>
+            <Media id="video1" ratio="16 / 9" className="mb" />
             <div className="grid3">
               {BENEFITS.map((b, i) => (
                 <article key={b.title} className="card reveal" style={{ transitionDelay: `${(i % 3) * 80}ms` }}>
@@ -174,6 +174,10 @@ export default function App() {
                   <p>{b.text}</p>
                 </article>
               ))}
+            </div>
+            <div className="duo">
+              <Media id="picture2" ratio="4 / 5" />
+              <Media id="picture3" ratio="4 / 5" />
             </div>
             <div className="center">
               <a className="btn btn-gold btn-lg" href="#pricing">I'm ready. Show me prices <span aria-hidden="true">→</span></a>
@@ -200,6 +204,15 @@ export default function App() {
                 </li>
               ))}
             </ol>
+          </div>
+        </section>
+
+        {/* VIDEO 2 */}
+        <section className="section watch">
+          <div className="wrap center">
+            <p className="kicker reveal">Watch</p>
+            <h2 className="reveal">See it <span className="gold">for yourself.</span></h2>
+            <Media id="video2" ratio="9 / 16" className="vertical" />
           </div>
         </section>
 
@@ -310,6 +323,9 @@ export default function App() {
 
         {/* FINAL CTA */}
         <section className="final">
+          <div className="wrap">
+            <Media id="picture4" ratio="21 / 9" className="mb banner" />
+          </div>
           <div className="wrap center">
             <h2>She deserves <span className="gold">the full man.</span></h2>
             <p className="sub">Stop wondering. Start performing.</p>
