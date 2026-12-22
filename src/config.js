@@ -63,21 +63,21 @@ export const REVIEW_SCREENSHOTS = []
 //  See MEDIA.md for where each slot sits on the page.
 // ------------------------------------------------------------
 export const MEDIA = {
-  picture1: { label: 'PICTURE 1', src: '', alt: '' },
-  picture2: { label: 'PICTURE 2', src: '', alt: '' },
-  picture3: { label: 'PICTURE 3', src: '', alt: '' },
-  picture4: { label: 'PICTURE 4', src: '', alt: '' },
-  picture5: { label: 'PICTURE 5', src: '', alt: '' },
-  picture6: { label: 'PICTURE 6', src: '', alt: '' },
-  video1: { label: 'VIDEO 1', src: '', poster: '' },
-  video2: { label: 'VIDEO 2', src: '', poster: '' },
+  picture1: { label: 'PICTURE 1', src: 'media/picture1.jpg', alt: '' },
+  picture2: { label: 'PICTURE 2', src: 'media/cum-1.jpg', alt: '' },
+  picture3: { label: 'PICTURE 3', src: 'media/cum-2.jpg', alt: '' },
+  picture4: { label: 'PICTURE 4', src: 'media/porn-2.jpg', alt: '' },
+  picture5: { label: 'PICTURE 5', src: 'media/disappointment.jpg', alt: '' },
+  picture6: { label: 'PICTURE 6', src: 'media/fucking.gif', alt: '' },
+  video1: { label: 'VIDEO 1', src: 'media/porn.webm', poster: '' },
+  video2: { label: 'VIDEO 2', src: 'media/stroking.mp4', poster: '' },
 }
 
 // Carousels: add as many images as you like, e.g.
 //   images: ['/media/c1-1.jpg', '/media/c1-2.jpg', '/media/c1-3.jpg']
 // Empty = shows `placeholders` dashed slides.
 export const CAROUSELS = {
-  carousel1: { label: 'CAROUSEL 1', images: [], placeholders: 5 },
-  carousel2: { label: 'CAROUSEL 2', images: [], placeholders: 5 },
-  carousel3: { label: 'CAROUSEL 3', images: [], placeholders: 5 },
+  carousel1: { label: 'CAROUSEL 1', images: ['media/dick-1.jpg', 'media/dick-2.jpg', 'media/dick-3.jpg', 'media/dick-4.jpg'], placeholders: 5 },
+  carousel2: { label: 'CAROUSEL 2', images: ['media/porn-1.jpg', 'media/porn-2.jpg', 'media/porn-3.jpg', 'media/porn-4.jpg'], placeholders: 5 },
+  carousel3: { label: 'CAROUSEL 3', images: ['media/porn-5.jpg', 'media/porn-6.jpg', 'media/porn-7.jpg', 'media/cum-3.jpg'], placeholders: 5 },
 }
