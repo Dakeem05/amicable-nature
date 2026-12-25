@@ -118,7 +118,7 @@ export default function App() {
             <div className="hero-visual">
               <div className="glow" aria-hidden="true" />
               <div className="ring" aria-hidden="true" />
-              <img src="/product.png" alt={`${PRODUCT} herbal syrup, box and bottle`} className="product" width="667" height="668" />
+              <img src="/product.png" alt={`${PRODUCT} herbal syrup, box and bottle`} className="product" width="705" height="717" />
               <div className="stamp" aria-hidden="true"><span>100%</span>Herbal</div>
               <div className="price-flag">
                 <small>From</small>
@@ -291,7 +291,7 @@ export default function App() {
                   {p.tag && <span className="ribbon">{p.tag}</span>}
                   <h3>{p.label}</h3>
                   <div className="bottles" aria-hidden="true">
-                    {Array.from({ length: p.bottles }).map((_, k) => <img key={k} src="/bottle.png" alt="" className="btl" width="240" height="546" loading="lazy" />)}
+                    {Array.from({ length: p.bottles }).map((_, k) => <img key={k} src="/bottle.png" alt="" className="btl" width="240" height="553" loading="lazy" />)}
                   </div>
                   <p className="amount">{money(p.price)}</p>
                   <p className="note">{p.note}</p>

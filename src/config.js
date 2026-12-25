@@ -13,9 +13,9 @@ export const CURRENCY = '₦'
 
 // Packages. `tag` is optional.
 export const PACKAGES = [
-  { id: 'solo', bottles: 1, price: 15000, label: 'Starter', note: '1 bottle · ~1 week' },
-  { id: 'duo', bottles: 2, price: 25000, label: 'Beast Mode', note: '2 bottles · ~2 weeks', tag: 'Most popular', save: 5000 },
-  { id: 'trio', bottles: 3, price: 30000, label: 'King Size', note: '3 bottles · full course', tag: 'Best value', save: 15000 },
+  { id: 'solo', bottles: 1, price: 15000, label: 'Starter', note: '1 bottle' },
+  { id: 'duo', bottles: 2, price: 25000, label: 'Beast Mode', note: '2 bottles', tag: 'Most popular', save: 5000 },
+  { id: 'trio', bottles: 3, price: 30000, label: 'King Size', note: '3 bottles', tag: 'Best value', save: 15000 },
 ]
 
 // ------------------------------------------------------------
