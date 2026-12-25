@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { BRAND, PRODUCT, PACKAGES, REVIEWS, REVIEW_SCREENSHOTS } from './config'
 import { money, waDefault, waPackage } from './lib'
-import AgeGate from './components/AgeGate'
+// import AgeGate from './components/AgeGate'
 import Media from './components/Media'
 import Carousel from './components/Carousel'
 import OrderForm from './components/OrderForm'
@@ -66,7 +66,7 @@ export default function App() {
 
   return (
     <>
-      <AgeGate />
+      {/* <AgeGate /> */}
 
       {/* Ticker */}
       <div className="ticker" aria-label="Key benefits">
